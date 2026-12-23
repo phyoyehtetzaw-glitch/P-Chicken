@@ -69,7 +69,7 @@ class _HomePageState extends State<HomePage> {
       appBar: AppBar(
         backgroundColor: Colors.deepOrange,
         foregroundColor: Colors.white,
-        title: const Text('P CHICKEN 🍗', style: TextStyle(fontWeight: FontWeight.bold)),
+        title: Image.asset('IMG_20261222_143817.png', height: 42, fit: BoxFit.contain),
         actions: [
           IconButton(
             tooltip: 'Cart',
@@ -102,13 +102,21 @@ class _HomePageState extends State<HomePage> {
           Container(
             width: double.infinity,
             padding: const EdgeInsets.all(24),
-            color: Colors.deepOrange,
-            child: const Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
+            color: const Color(0xFF171717),
+            child: Row(
               children: [
-                Text('Welcome to P Chicken!', style: TextStyle(color: Colors.white, fontSize: 25, fontWeight: FontWeight.bold)),
-                SizedBox(height: 8),
-                Text('Fresh & Crispy Every Day ❤️', style: TextStyle(color: Colors.white, fontSize: 16)),
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: const [
+                      Text('Welcome to P Chicken!', style: TextStyle(color: Colors.white, fontSize: 23, fontWeight: FontWeight.bold)),
+                      SizedBox(height: 8),
+                      Text('Fresh & Crispy Every Day ❤️', style: TextStyle(color: Colors.white70, fontSize: 15)),
+                    ],
+                  ),
+                ),
+                const SizedBox(width: 12),
+                Image.asset('IMG_20261222_143817.png', width: 92, height: 72, fit: BoxFit.contain),
               ],
             ),
           ),
